@@ -82,7 +82,7 @@
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/taishan1994/AIInfra"><b>AIInfra</b></a><br><img src="https://img.shields.io/github/stars/taishan1994/AIInfra?style=flat-square&label=Stars"></td>
-    <td></td><td></td><td></td>
+    <td> align="center"><a href="https://github.com/taishan1994/DeepSeek-Harness-RAG"><b>DeepSeek-Harness-RAG</b></a><br><img src="https://img.shields.io/github/stars/taishan1994/DeepSeek-Harness-RAG?style=flat-square&label=Stars"></td><td></td><td></td>
   </tr>
 </table>
 
