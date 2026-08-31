@@ -31,23 +31,30 @@
   <img height="165" src="https://mine-github-readme-stats-fxni.vercel.app/api?username=taishan1994&show_icons=true&hide_border=true&theme=transparent" alt="GitHub Stats">
 </div> -->
 
-<!-- GitHub Stats + Languages -->
-
 <div align="center">
-  <img height="165" src="https://mine-github-readme-stats-fxni.vercel.app/api?username=taishan1994&show_icons=true&hide_border=true&theme=transparent" alt="GitHub Stats">
-  <img height="165" src="https://mine-github-readme-stats-fxni.vercel.app/api/top-langs/?username=taishan1994&layout=compact&hide_border=true&theme=transparent" alt="Top Languages">
+  <img height="165"
+       src="https://mine-github-readme-stats-fxni.vercel.app/api?username=taishan1994&show_icons=true&hide_border=true&theme=transparent"
+       alt="GitHub Stats">
+
+  <img height="165"
+       src="https://mine-github-readme-stats-fxni.vercel.app/api/top-langs/?username=taishan1994&layout=compact&hide_border=true&theme=transparent"
+       alt="Top Languages">
 </div>
 
-<!-- Streak -->
+<br>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=taishan1994&theme=transparent&hide_border=true" alt="GitHub Streak">
+  <img
+       src="https://streak-stats.demolab.com/?user=taishan1994&theme=transparent&hide_border=true"
+       alt="GitHub Streak">
 </div>
 
-<!-- Activity Graph -->
+<br>
 
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=taishan1994&theme=github-compact&hide_border=true" alt="Activity Graph">
+  <img width="95%"
+       src="https://github-readme-activity-graph.vercel.app/graph?username=taishan1994&theme=github-compact&hide_border=true&area=true"
+       alt="GitHub Activity Graph">
 </div>
 
 ---
