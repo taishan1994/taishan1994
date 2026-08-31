@@ -26,8 +26,9 @@
 - 📫 微信：**gongoubo**
 
 ## 📊 GitHub
-
+<div align="center">
 <img height="165" src="https://mine-github-readme-stats-fxni.vercel.app/api?username=taishan1994&show_icons=true&hide_border=true&theme=transparent" alt="GitHub Stats">
+</div>
 
 ---
 
