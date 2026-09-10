@@ -8,8 +8,7 @@
   <a href="https://taishan1994.github.io/"><img src="https://img.shields.io/badge/Homepage-taishan1994.github.io-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Homepage"></a>
   <a href="https://www.cnblogs.com/xiximayou/"><img src="https://img.shields.io/badge/博客园-160w%2B%20阅读-2F7DC1?style=flat-square" alt="博客园"></a>
   <a href="https://www.zhihu.com/people/gong-ou-bo"><img src="https://img.shields.io/badge/知乎-西西嘛呦-0084FF?style=flat-square&logo=zhihu&logoColor=white" alt="知乎"></a>
-  <!-- <img src="https://komarev.com/ghpvc/?username=taishan1994&label=Profile%20Views&style=flat-square" alt="Profile Views"> -->
-  ![Profile Views](https://profile-counter.glitch.me/taishan1994/count.svg)
+  <img src="https://komarev.com/ghpvc/?username=taishan1994&label=Profile%20Views&style=flat-square" alt="Profile Views">
 </p>
 
 </div>
